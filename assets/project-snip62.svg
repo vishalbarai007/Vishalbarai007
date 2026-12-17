@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72">
+  <rect width="900" height="72" fill="#0D1117" rx="6" />
+  <g transform="translate(10, 14) scale(0.75)" fill="none" stroke="#E6EDF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+  </g>
+  <text x="36" y="29" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.4">SNIP62-URL-SHORTENER</text>
+  <text x="10" y="53" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">High-scale Base62 + KGS URL shortener with Upstash Redis &amp; Neon Postgres.</text>
+  <rect x="538" y="23" width="98" height="26" rx="6" fill="#161B22" stroke="#5C1616" stroke-width="1" />
+  <text x="587.0" y="40" text-anchor="middle" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">TypeScript</text>
+  <rect x="644" y="23" width="120" height="26" rx="6" fill="#161B22" stroke="#5C1616" stroke-width="1" />
+  <text x="704.0" y="40" text-anchor="middle" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Upstash Redis</text>
+  <rect x="772" y="23" width="120" height="26" rx="6" fill="#161B22" stroke="#5C1616" stroke-width="1" />
+  <text x="832.0" y="40" text-anchor="middle" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Neon Postgres</text>
+  <line x1="8" y1="71" x2="892" y2="71" stroke="#1C2128" stroke-width="1" />
+</svg>

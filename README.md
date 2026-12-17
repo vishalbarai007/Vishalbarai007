@@ -2,16 +2,16 @@
 
 ![Vishal Barai — It's not over until you give up](./banner.png)
 
-<h1><kbd>Vishal Barai</kbd></h1>
+<h1><strong>Vishal Barai</strong></h1>
 
 <!-- <p><em>"It's not over until you give up."</em></p> -->
 
 <p>
   <a href="https://github.com/vishalbarai007">
-    <img src="https://img.shields.io/github/stars/vishalbarai007?style=flat&color=8B0000&labelColor=0D1117&label=%E2%98%85%20STARS" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/vishalbarai007?style=flat&logo=github&logoColor=white&color=8B0000&labelColor=0D1117&label=STARS" alt="GitHub Stars" />
   </a>
   <a href="https://github.com/vishalbarai007?tab=followers">
-    <img src="https://img.shields.io/github/followers/vishalbarai007?style=flat&color=8B0000&labelColor=0D1117&label=FOLLOWERS" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/vishalbarai007?style=flat&logo=github&logoColor=white&color=8B0000&labelColor=0D1117&label=FOLLOWERS" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/vishalbarai007">
     <img src="https://komarev.com/ghpvc/?username=vishalbarai007&style=flat&color=8B0000&label=VIEWS" alt="Profile Views" />
@@ -35,9 +35,9 @@
 
 </div>
 
----
+<br/>
 
-## 🥊 Know About Me
+<img src="./assets/section-about.svg" width="100%" alt="Know About Me" />
 
 <table>
   <tr>
@@ -57,9 +57,11 @@
   </tr>
 </table>
 
----
+<br/>
 
-## ⚡ Arsenal / Tech Stack
+<img src="./assets/section-stack.svg" width="100%" alt="Arsenal / Tech Stack" />
+
+<br/><br/>
 
 <div align="center">
 
@@ -78,24 +80,32 @@
 
 </div>
 
----
+<br/>
 
-## 🔥 Top Projects
+<img src="./assets/section-projects.svg" width="100%" alt="Top Projects (built to push limits)" />
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| 🛡️ **[RED-SHIELD](https://github.com/vishalbarai007/Red-Shield)** | Multi-modal red-team operations & automated penetration testing framework powered by LLM orchestration. | `Python` `Docker` `Security` |
-| ⚡ **[SNIP62-URL-SHORTENER](https://github.com/vishalbarai007/snip62-url-shortener)** | High-scale Base62 + KGS URL shortener with Upstash Redis 80/20 cache, Neon Postgres, and Vercel Cron. | `TypeScript` `Redis` `PostgreSQL` |
-| 🌲 **[FOREST-FIRE-PREDICTOR](https://github.com/vishalbarai007/Forest-Fire-Predictor)** ([Live](https://forest-fire-predictor-nine.vercel.app)) | Wildfire probability & spread simulation platform with 3D/2D geospatial raster visualization using AI/ML. | `Next.js` `Python` `Geospatial` |
-| 🌊 **[FLOATCHAT](https://github.com/vishalbarai007/FloatChat)** | Advanced oceanographic ARGO float telemetry analytics and real-time situational tracking dashboard. | `TypeScript` `Analytics` `AI` |
+<a href="https://github.com/vishalbarai007/Red-Shield">
+  <img src="./assets/project-red-shield.svg" width="100%" alt="RED-SHIELD — Multi-modal red-team operations and automated penetration testing suite" />
+</a>
+<a href="https://github.com/vishalbarai007/snip62-url-shortener">
+  <img src="./assets/project-snip62.svg" width="100%" alt="SNIP62-URL-SHORTENER — High-scale Base62 and KGS URL shortener" />
+</a>
+<a href="https://github.com/vishalbarai007/Forest-Fire-Predictor">
+  <img src="./assets/project-forest-fire.svg" width="100%" alt="FOREST-FIRE-PREDICTOR — Next.js geospatial wildfire probability and spread simulator" />
+</a>
+<a href="https://github.com/vishalbarai007/FloatChat">
+  <img src="./assets/project-floatchat.svg" width="100%" alt="FLOATCHAT — Advanced oceanographic ARGO float telemetry analytics platform" />
+</a>
 
----
+<br/>
 
-## 📊 GitHub Analytics
+<img src="./assets/section-analytics.svg" width="100%" alt="GitHub Analytics" />
+
+<br/><br/>
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishalbarai007&theme=github_dark" width="100%" alt="GitHub Profile Summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishalbarai007&theme=github_dark&bg_color=000000&title_color=8B0000&icon_color=8B0000&chart_color=8B0000&text_color=FFFFFF&border_color=1f242c" width="100%" alt="GitHub Profile Summary" />
 
 <br/><br/>
 
@@ -108,9 +118,35 @@
 
 </div>
 
----
+<br/>
+
+<img src="./assets/section-connect.svg" width="100%" alt="Connect" />
+
+<br/><br/>
 
 <div align="center">
+
+<a href="https://vishalbarai-portfolio.vercel.app/">
+  <img src="./assets/btn-portfolio.svg" alt="Portfolio" />
+</a>
+&nbsp;
+<a href="https://github.com/vishalbarai007">
+  <img src="./assets/btn-github.svg" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/vishalbarai/">
+  <img src="./assets/btn-linkedin.svg" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:vishalbaraiofficial02@gmail.com">
+  <img src="./assets/btn-gmail.svg" alt="Gmail" />
+</a>
+&nbsp;
+<a href="https://drive.google.com/file/d/1E2bx_w2-3dd_QVlM6V59f_yPu5B1Dtdr/view?usp=sharing">
+  <img src="./assets/btn-resume.svg" alt="Resume" />
+</a>
+
+<br/><br/>
 
 > *Code is never finished. It only gets slightly less terrible over time.*  
 > *Every commit is essentially a small, desperate apology to my future self.*
