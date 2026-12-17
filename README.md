@@ -26,7 +26,7 @@
 <table>
   <tr>
     <td width="35%" align="center" valign="middle">
-      <img src="./boxing-fist.jpg" width="100%" alt="Late-night coding overlooking the city" />
+      <img src="./Boxing-fist.png" width="100%" alt="Late-night coding overlooking the city" />
     </td>
     <td width="65%" valign="top">
       <h3>Hey there! I'm Vishal</h3>
