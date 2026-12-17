@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86">
+  <rect width="900" height="86" fill="#0D1117" rx="6" />
+  <g transform="translate(10, 14) scale(0.75)" fill="none" stroke="#E6EDF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10" />
+      <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+  </g>
+  <text x="36" y="29" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="0.4">ADVENTURER</text>
+  <text x="10" y="52" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Full-stack tour, travel, and trekking discovery platform with easy</text>
+  <text x="10" y="70" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">navigation and curated content for adventure enthusiasts.</text>
+  <rect x="643" y="30" width="98" height="26" rx="6" fill="#161B22" stroke="#5C1616" stroke-width="1" />
+  <text x="692.0" y="47" text-anchor="middle" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">TypeScript</text>
+  <rect x="749" y="30" width="60" height="26" rx="6" fill="#161B22" stroke="#5C1616" stroke-width="1" />
+  <text x="779.0" y="47" text-anchor="middle" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">React</text>
+  <rect x="817" y="30" width="75" height="26" rx="6" fill="#161B22" stroke="#5C1616" stroke-width="1" />
+  <text x="854.5" y="47" text-anchor="middle" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Node.js</text>
+  <line x1="8" y1="85" x2="892" y2="85" stroke="#1C2128" stroke-width="1" />
+</svg>

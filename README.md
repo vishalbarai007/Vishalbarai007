@@ -17,22 +17,6 @@
     <img src="https://komarev.com/ghpvc/?username=vishalbarai007&style=flat&color=8B0000&label=VIEWS" alt="Profile Views" />
   </a>
 </p>
-
-<p>
-  <a href="https://vishalbarai-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-8B0000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/vishalbarai/">
-    <img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:vishalbaraiofficial02@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://drive.google.com/file/d/1E2bx_w2-3dd_QVlM6V59f_yPu5B1Dtdr/view?usp=sharing">
-    <img src="https://img.shields.io/badge/Resume-8B0000?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
-  </a>
-</p>
-
 </div>
 
 <br/>
@@ -84,17 +68,17 @@
 
 <img src="./assets/section-projects.svg" width="100%" alt="Top Projects (built to push limits)" />
 
-<a href="https://github.com/vishalbarai007/Red-Shield">
-  <img src="./assets/project-red-shield.svg" width="100%" alt="RED-SHIELD — Multi-modal red-team operations and automated penetration testing suite" />
-</a>
-<a href="https://github.com/vishalbarai007/snip62-url-shortener">
-  <img src="./assets/project-snip62.svg" width="100%" alt="SNIP62-URL-SHORTENER — High-scale Base62 and KGS URL shortener" />
+<a href="https://github.com/vishalbarai007/Adventurer">
+  <img src="./assets/project-adventurer.svg" width="100%" alt="ADVENTURER — Full-stack tour, travel, and trekking discovery platform" />
 </a>
 <a href="https://github.com/vishalbarai007/Forest-Fire-Predictor">
-  <img src="./assets/project-forest-fire.svg" width="100%" alt="FOREST-FIRE-PREDICTOR — Next.js geospatial wildfire probability and spread simulator" />
+  <img src="./assets/project-forest-fire.svg" width="100%" alt="FOREST-FIRE-PREDICTOR — Full-stack Next.js wildfire probability and spread simulation platform" />
 </a>
-<a href="https://github.com/vishalbarai007/FloatChat">
-  <img src="./assets/project-floatchat.svg" width="100%" alt="FLOATCHAT — Advanced oceanographic ARGO float telemetry analytics platform" />
+<a href="https://github.com/vishalbarai007/DZap">
+  <img src="./assets/project-dzap.svg" width="100%" alt="DZAP (private) — Dual data-recovery and NIST SP 800-88 compliant media-sanitization live USB utility" />
+</a>
+<a href="https://github.com/vishalbarai007/snip62-url-shortener">
+  <img src="./assets/project-snip62.svg" width="100%" alt="SNIP62-URL-SHORTENER — High-scale single-page URL shortener" />
 </a>
 
 <br/>
