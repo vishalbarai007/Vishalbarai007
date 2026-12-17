@@ -110,15 +110,6 @@
 
 ---
 
-## 🔗 Connect
-
-- **Portfolio:** [vishalbarai-portfolio.vercel.app](https://vishalbarai-portfolio.vercel.app/)
-- **LinkedIn:** [linkedin.com/in/vishalbarai](https://www.linkedin.com/in/vishalbarai/)
-- **Email:** [vishalbaraiofficial02@gmail.com](mailto:vishalbaraiofficial02@gmail.com)
-- **Resume:** [View Resume (Google Drive)](https://drive.google.com/file/d/1E2bx_w2-3dd_QVlM6V59f_yPu5B1Dtdr/view?usp=sharing)
-
----
-
 <div align="center">
 
 > *Code is never finished. It only gets slightly less terrible over time.*  
