@@ -4,7 +4,7 @@
 
 <h1><kbd>Vishal Barai</kbd></h1>
 
-<p><em>"It's not over until you give up."</em></p>
+<!-- <p><em>"It's not over until you give up."</em></p> -->
 
 <p>
   <a href="https://github.com/vishalbarai007">
